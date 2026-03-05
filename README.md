@@ -11,7 +11,7 @@ A simple and clean **Notes Management Web App** that allows users to create and 
 
 ## 🖼️ Preview
 
-![Dashboard Screenshot](src/assets/dashboard.png)
+![Dashboard Screenshot](src/assets/notes.png)
 
 ## 🛠️ Built With
 
